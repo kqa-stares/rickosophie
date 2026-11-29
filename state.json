@@ -26,12 +26,13 @@
     "sens-de-la-vie",
     "libre-arbitre",
     "quatre-mille-semaines",
-    "solitude"
+    "solitude",
+    "hasard",
+    "aller-mal",
+    "la-liberte"
   ],
   "slots": {
     "fr": {
-      "2026-11-21 08:00": "argent",
-      "2026-11-21 20:00": "influenceurs",
       "2026-11-22 08:00": "administration",
       "2026-11-22 20:00": "pouvoir",
       "2026-11-23 08:00": "tradition",
@@ -45,7 +46,9 @@
       "2026-11-27 08:00": "sens-de-la-vie",
       "2026-11-27 20:00": "libre-arbitre",
       "2026-11-28 08:00": "quatre-mille-semaines",
-      "2026-11-28 20:00": "solitude"
+      "2026-11-28 20:00": "solitude",
+      "2026-11-29 08:00": "aller-mal",
+      "2026-11-29 20:00": "la-liberte"
     }
   },
   "posts": [
@@ -246,58 +249,33 @@
       "lang": "fr",
       "topic": "quatre-mille-semaines",
       "title": "Quatre mille semaines",
-      "when": "2026-11-28T08:21:00"
+      "when": "2026-11-28T08:21:00",
+      "checked": true
     },
     {
       "id": "6b0a40e6fd1317364f058e84",
       "lang": "fr",
       "topic": "solitude",
       "title": "Être seul",
-      "when": "2026-11-28T19:53:00"
+      "when": "2026-11-28T19:53:00",
+      "checked": true
+    },
+    {
+      "id": "6b0b87919b191d26f0d00a56",
+      "lang": "fr",
+      "topic": "aller-mal",
+      "title": "Aller mal, c'est pas une faiblesse",
+      "when": "2026-11-29T07:54:00"
+    },
+    {
+      "id": "6b0b8dbe472e61695ef3432f",
+      "lang": "fr",
+      "topic": "la-liberte",
+      "title": "T'es libre, enfin presque",
+      "when": "2026-11-29T20:19:00"
     }
   ],
   "recent_clips": [
-    "0275.mp4",
-    "0288.mp4",
-    "0219.mp4",
-    "0254.mp4",
-    "0243.mp4",
-    "0066.mp4",
-    "0161.mp4",
-    "0290.mp4",
-    "0280.mp4",
-    "0036.mp4",
-    "0190.mp4",
-    "0201.mp4",
-    "0295.mp4",
-    "0110.mp4",
-    "0184.mp4",
-    "0223.mp4",
-    "0160.mp4",
-    "0301.mp4",
-    "0186.mp4",
-    "0179.mp4",
-    "0055.mp4",
-    "0046.mp4",
-    "0079.mp4",
-    "0204.mp4",
-    "0202.mp4",
-    "0229.mp4",
-    "0251.mp4",
-    "0323.mp4",
-    "0189.mp4",
-    "0335.mp4",
-    "0178.mp4",
-    "0082.mp4",
-    "0164.mp4",
-    "0054.mp4",
-    "0152.mp4",
-    "0320.mp4",
-    "0013.mp4",
-    "0201.mp4",
-    "0241.mp4",
-    "0295.mp4",
-    "0143.mp4",
     "0086.mp4",
     "0236.mp4",
     "0190.mp4",
@@ -456,12 +434,54 @@
     "0001.mp4",
     "0096.mp4",
     "0190.mp4",
-    "0201.mp4"
+    "0201.mp4",
+    "0004.mp4",
+    "0122.mp4",
+    "0255.mp4",
+    "0131.mp4",
+    "0197.mp4",
+    "0333.mp4",
+    "0321.mp4",
+    "0077.mp4",
+    "0277.mp4",
+    "0023.mp4",
+    "0299.mp4",
+    "0158.mp4",
+    "0080.mp4",
+    "0307.mp4",
+    "0124.mp4",
+    "0061.mp4",
+    "0180.mp4",
+    "0075.mp4",
+    "0293.mp4",
+    "0260.mp4",
+    "0201.mp4",
+    "0223.mp4",
+    "0066.mp4",
+    "0288.mp4",
+    "0301.mp4",
+    "0254.mp4",
+    "0161.mp4",
+    "0113.mp4",
+    "0280.mp4",
+    "0201.mp4",
+    "0290.mp4",
+    "0074.mp4",
+    "0295.mp4",
+    "0046.mp4",
+    "0318.mp4",
+    "0160.mp4",
+    "0243.mp4",
+    "0274.mp4",
+    "0112.mp4",
+    "0305.mp4",
+    "0047.mp4"
   ],
   "reminders": [
     "topics:fr:9:10"
   ],
   "skipped": [
-    "merite"
+    "merite",
+    "hasard"
   ]
 }
