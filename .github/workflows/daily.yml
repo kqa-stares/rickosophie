@@ -33,9 +33,28 @@ jobs:
         with:
           ref: ${{ github.event_name == 'workflow_dispatch' && github.ref_name || 'main' }}
 
+      - name: Were today's videos already sent? (the backup run then has nothing to do)
+        id: today
+        run: |
+          python3 - <<'PY' >> $GITHUB_OUTPUT
+          import json, os
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          done = False
+          if os.environ.get("GITHUB_EVENT_NAME") == "schedule":
+              cfg = json.load(open("config.json", encoding="utf-8"))
+              day = datetime.now(ZoneInfo(cfg.get("timezone", "Europe/Paris"))).strftime("%Y-%m-%d")
+              slots = json.load(open("state.json", encoding="utf-8")).get("slots", {}).get("fr", {}) if os.path.exists("state.json") else {}
+              done = all(f"{day} {t}" in slots for t in cfg["languages"]["fr"]["post_times"])
+          print(f"done={'true' if done else 'false'}")
+          PY
+          cat $GITHUB_OUTPUT
+
       - uses: astral-sh/setup-uv@v6
+        if: steps.today.outputs.done != 'true'
 
       - name: Reuse models and installs from earlier runs
+        if: steps.today.outputs.done != 'true'
         uses: actions/cache@v4
         with:
           path: |
@@ -45,7 +64,9 @@ jobs:
             assets/private
             assets/music/*.mp3
           key: rick-${{ hashFiles('.github/workflows/daily.yml') }}-${{ github.run_id }}
-          restore-keys: rick-${{ hashFiles('.github/workflows/daily.yml') }}-
+          restore-keys: |
+            rick-${{ hashFiles('.github/workflows/daily.yml') }}-
+            rick-
 
       - name: List the Zernio accounts (mode accounts only)
         if: github.event.inputs.mode == 'accounts'
@@ -66,7 +87,7 @@ jobs:
           exit 0
 
       - name: Get the private files (series clips, Rick's voice model)
-        if: github.event.inputs.mode != 'accounts'
+        if: github.event.inputs.mode != 'accounts' && steps.today.outputs.done != 'true'
         env:
           GH_TOKEN: ${{ secrets.ASSETS_TOKEN }}
         run: |
@@ -79,11 +100,11 @@ jobs:
           ls assets/private assets/private/voice | head -20
 
       - name: Install FFmpeg and the two Python environments
-        if: github.event.inputs.mode != 'accounts'
+        if: github.event.inputs.mode != 'accounts' && steps.today.outputs.done != 'true'
         timeout-minutes: 30  # a stuck download fails fast, so the backup run can try again
         run: |
           for i in 1 2 3; do
-            sudo apt-get update -q && sudo apt-get install -y -q -o Acquire::Retries=3 ffmpeg && break
+            sudo apt-get update -q && sudo apt-get install -y -q --no-install-recommends -o Acquire::Retries=3 ffmpeg && break
             [ $i = 3 ] && exit 1
             sleep 30
           done
@@ -107,7 +128,7 @@ jobs:
           echo "APPLIO=$PWD/.applio" >> $GITHUB_ENV
 
       - name: Make and send the videos
-        if: github.event.inputs.mode != 'accounts'
+        if: github.event.inputs.mode != 'accounts' && steps.today.outputs.done != 'true'
         env:
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
