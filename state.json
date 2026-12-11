@@ -52,12 +52,13 @@
     "les-etoiles",
     "les-notes",
     "les-questions-sans-reponse",
-    "le-sapin-de-noel"
+    "le-sapin-de-noel",
+    "les-debats-televises",
+    "le-cv-qui-ment-poliment",
+    "le-petit-dejeuner"
   ],
   "slots": {
     "fr": {
-      "2026-12-03 08:00": "la-publicite",
-      "2026-12-03 20:00": "l-univers",
       "2026-12-04 08:00": "les-devoirs",
       "2026-12-04 20:00": "la-verite",
       "2026-12-05 08:00": "les-promesses-politiques",
@@ -71,26 +72,12 @@
       "2026-12-09 08:00": "les-etoiles",
       "2026-12-09 20:00": "les-notes",
       "2026-12-10 08:00": "les-questions-sans-reponse",
-      "2026-12-10 20:00": "le-sapin-de-noel"
+      "2026-12-10 20:00": "le-sapin-de-noel",
+      "2026-12-11 08:00": "les-debats-televises",
+      "2026-12-11 20:00": "le-petit-dejeuner"
     }
   },
   "posts": [
-    {
-      "id": "6b0793be58917d47e5d54bb4",
-      "lang": "fr",
-      "topic": "dernier-episode",
-      "title": "Juste un dernier épisode",
-      "when": "2026-11-26T07:45:00",
-      "checked": true
-    },
-    {
-      "id": "6b07a10f40f184824b35f523",
-      "lang": "fr",
-      "topic": "mort",
-      "title": "La mort, le seul rendez-vous sûr",
-      "when": "2026-11-26T19:45:00",
-      "checked": true
-    },
     {
       "id": "6b08eafde4404bd46ad85e18",
       "lang": "fr",
@@ -304,60 +291,33 @@
       "lang": "fr",
       "topic": "les-questions-sans-reponse",
       "title": "Les questions sans réponse",
-      "when": "2026-12-10T08:19:00"
+      "when": "2026-12-10T08:19:00",
+      "checked": true
     },
     {
       "id": "6b1a0ea297c2e6a36689a041",
       "lang": "fr",
       "topic": "le-sapin-de-noel",
       "title": "Le sapin dans ton salon",
-      "when": "2026-12-10T19:28:00"
+      "when": "2026-12-10T19:28:00",
+      "checked": true
+    },
+    {
+      "id": "6b1b5cac6ce4febc72e09177",
+      "lang": "fr",
+      "topic": "les-debats-televises",
+      "title": "Les débats à la télé",
+      "when": "2026-12-11T08:14:00"
+    },
+    {
+      "id": "6b1b748402363ebff2b321a7",
+      "lang": "fr",
+      "topic": "le-petit-dejeuner",
+      "title": "Le repas le plus important",
+      "when": "2026-12-11T20:15:00"
     }
   ],
   "recent_clips": [
-    "0064.mp4",
-    "0190.mp4",
-    "0209.mp4",
-    "0223.mp4",
-    "0275.mp4",
-    "0201.mp4",
-    "0332.mp4",
-    "0295.mp4",
-    "0340.mp4",
-    "0046.mp4",
-    "0248.mp4",
-    "0063.mp4",
-    "0320.mp4",
-    "0071.mp4",
-    "0173.mp4",
-    "0237.mp4",
-    "0278.mp4",
-    "0188.mp4",
-    "0256.mp4",
-    "0133.mp4",
-    "0104.mp4",
-    "0041.mp4",
-    "0192.mp4",
-    "0191.mp4",
-    "0261.mp4",
-    "0324.mp4",
-    "0201.mp4",
-    "0239.mp4",
-    "0184.mp4",
-    "0046.mp4",
-    "0223.mp4",
-    "0020.mp4",
-    "0293.mp4",
-    "0238.mp4",
-    "0007.mp4",
-    "0145.mp4",
-    "0084.mp4",
-    "0008.mp4",
-    "0034.mp4",
-    "0279.mp4",
-    "0298.mp4",
-    "0153.mp4",
-    "0220.mp4",
     "0108.mp4",
     "0246.mp4",
     "0294.mp4",
@@ -514,7 +474,50 @@
     "0160.mp4",
     "0186.mp4",
     "0236.mp4",
-    "0047.mp4"
+    "0047.mp4",
+    "0189.mp4",
+    "0338.mp4",
+    "0243.mp4",
+    "0251.mp4",
+    "0143.mp4",
+    "0215.mp4",
+    "0081.mp4",
+    "0032.mp4",
+    "0097.mp4",
+    "0233.mp4",
+    "0066.mp4",
+    "0033.mp4",
+    "0242.mp4",
+    "0144.mp4",
+    "0039.mp4",
+    "0129.mp4",
+    "0201.mp4",
+    "0295.mp4",
+    "0219.mp4",
+    "0014.mp4",
+    "0046.mp4",
+    "0054.mp4",
+    "0064.mp4",
+    "0248.mp4",
+    "0173.mp4",
+    "0278.mp4",
+    "0063.mp4",
+    "0164.mp4",
+    "0320.mp4",
+    "0071.mp4",
+    "0188.mp4",
+    "0041.mp4",
+    "0133.mp4",
+    "0256.mp4",
+    "0104.mp4",
+    "0237.mp4",
+    "0236.mp4",
+    "0223.mp4",
+    "0275.mp4",
+    "0201.mp4",
+    "0209.mp4",
+    "0131.mp4",
+    "0046.mp4"
   ],
   "reminders": [
     "topics:fr:9:10"
@@ -522,6 +525,7 @@
   "skipped": [
     "merite",
     "hasard",
-    "le-reveil-qui-sonne"
+    "le-reveil-qui-sonne",
+    "le-cv-qui-ment-poliment"
   ]
 }
