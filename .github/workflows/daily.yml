@@ -9,6 +9,9 @@ on:
   schedule:
     - cron: "07 0 * * *"   # 00:07 UTC: the two videos take about 1 h 15, posts are at 08:00 and 20:00 Paris (±35 min)
     - cron: "37 3 * * *"   # backup in case GitHub skipped the first one (done before 07:00 Paris); skips slots already sent
+  push:   # the nightly Claude task changes this file: GitHub starts at once (its own clock ran 14 h late in Dec 2026)
+    branches: [main]
+    paths: [".github/trigger/daily.txt"]
   workflow_dispatch:
     inputs:
       mode:
