@@ -65,12 +65,11 @@
     "le-bac",
     "la-conscience",
     "les-sondages",
-    "l-entretien-d-embauche"
+    "l-entretien-d-embauche",
+    "les-transports-en-commun"
   ],
   "slots": {
     "fr": {
-      "2026-12-09 08:00": "les-etoiles",
-      "2026-12-09 20:00": "les-notes",
       "2026-12-10 08:00": "les-questions-sans-reponse",
       "2026-12-10 20:00": "le-sapin-de-noel",
       "2026-12-11 08:00": "les-debats-televises",
@@ -84,18 +83,11 @@
       "2026-12-15 08:00": "le-bac",
       "2026-12-15 20:00": "la-conscience",
       "2026-12-16 08:00": "les-sondages",
-      "2026-12-16 20:00": "l-entretien-d-embauche"
+      "2026-12-16 20:00": "l-entretien-d-embauche",
+      "2026-12-17 08:00": "les-transports-en-commun"
     }
   },
   "posts": [
-    {
-      "id": "6b0f854f5c5b35036284492d",
-      "lang": "fr",
-      "topic": "les-notifications",
-      "title": "Les notifications te dressent",
-      "when": "2026-12-02T07:27:00",
-      "checked": true
-    },
     {
       "id": "6b0f95b6ce4c0ad92ea54e29",
       "lang": "fr",
@@ -317,37 +309,26 @@
       "lang": "fr",
       "topic": "les-sondages",
       "title": "Les sondages et toi",
-      "when": "2026-12-16T07:43:00"
+      "when": "2026-12-16T07:43:00",
+      "checked": true
     },
     {
       "id": "6b21f452b5408a4976fc4a4a",
       "lang": "fr",
       "topic": "l-entretien-d-embauche",
       "title": "L'entretien d'embauche",
-      "when": "2026-12-16T20:16:00"
+      "when": "2026-12-16T20:16:00",
+      "checked": true
+    },
+    {
+      "id": "6b234d9954c998ee6dc35df6",
+      "lang": "fr",
+      "topic": "les-transports-en-commun",
+      "title": "Le métro, ce laboratoire",
+      "when": "2026-12-17T08:31:00"
     }
   ],
   "recent_clips": [
-    "0241.mp4",
-    "0293.mp4",
-    "0201.mp4",
-    "0046.mp4",
-    "0190.mp4",
-    "0047.mp4",
-    "0316.mp4",
-    "0294.mp4",
-    "0022.mp4",
-    "0246.mp4",
-    "0142.mp4",
-    "0337.mp4",
-    "0211.mp4",
-    "0025.mp4",
-    "0154.mp4",
-    "0108.mp4",
-    "0300.mp4",
-    "0199.mp4",
-    "0156.mp4",
-    "0111.mp4",
     "0021.mp4",
     "0309.mp4",
     "0170.mp4",
@@ -527,7 +508,27 @@
     "0236.mp4",
     "0229.mp4",
     "0125.mp4",
-    "0046.mp4"
+    "0046.mp4",
+    "0020.mp4",
+    "0153.mp4",
+    "0008.mp4",
+    "0279.mp4",
+    "0145.mp4",
+    "0192.mp4",
+    "0191.mp4",
+    "0324.mp4",
+    "0084.mp4",
+    "0298.mp4",
+    "0034.mp4",
+    "0295.mp4",
+    "0201.mp4",
+    "0239.mp4",
+    "0007.mp4",
+    "0220.mp4",
+    "0229.mp4",
+    "0318.mp4",
+    "0261.mp4",
+    "0268.mp4"
   ],
   "reminders": [
     "topics:fr:9:10"
