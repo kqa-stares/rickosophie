@@ -326,7 +326,8 @@
       "lang": "fr",
       "topic": "l-orientation",
       "title": "L'orientation, ce grand tirage",
-      "when": "2026-12-20T07:26:00"
+      "when": "2026-12-20T07:26:00",
+      "checked": true
     },
     {
       "id": "6b276b7c940702a0768114ca",
