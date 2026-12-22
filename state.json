@@ -76,12 +76,13 @@
     "l-orientation",
     "l-ame",
     "la-democratie",
-    "noel-en-famille"
+    "noel-en-famille",
+    "le-stage-non-paye",
+    "les-bouchons",
+    "l-estime-de-soi"
   ],
   "slots": {
     "fr": {
-      "2026-12-14 08:00": "le-luxe",
-      "2026-12-14 20:00": "le-soleil-qui-finira-par-s-eteindre",
       "2026-12-15 08:00": "le-bac",
       "2026-12-15 20:00": "la-conscience",
       "2026-12-16 08:00": "les-sondages",
@@ -95,26 +96,12 @@
       "2026-12-20 08:00": "l-orientation",
       "2026-12-20 20:00": "l-ame",
       "2026-12-21 08:00": "la-democratie",
-      "2026-12-21 20:00": "noel-en-famille"
+      "2026-12-21 20:00": "noel-en-famille",
+      "2026-12-22 08:00": "les-bouchons",
+      "2026-12-22 20:00": "l-estime-de-soi"
     }
   },
   "posts": [
-    {
-      "id": "6b1612f4addc400e4de95a55",
-      "lang": "fr",
-      "topic": "le-miroir",
-      "title": "Le miroir te ment",
-      "when": "2026-12-07T08:09:00",
-      "checked": true
-    },
-    {
-      "id": "6b161e65d0efa2a97a779905",
-      "lang": "fr",
-      "topic": "le-scroll-infini",
-      "title": "Le scroll infini",
-      "when": "2026-12-07T20:00:00",
-      "checked": true
-    },
     {
       "id": "6b1761e6a40157342363fb59",
       "lang": "fr",
@@ -328,57 +315,33 @@
       "lang": "fr",
       "topic": "la-democratie",
       "title": "La démocratie, cette fragile",
-      "when": "2026-12-21T08:26:00"
+      "when": "2026-12-21T08:26:00",
+      "checked": true
     },
     {
       "id": "6b2897e6f726472aa62f8573",
       "lang": "fr",
       "topic": "noel-en-famille",
       "title": "Noël en famille",
-      "when": "2026-12-21T20:14:00"
+      "when": "2026-12-21T20:14:00",
+      "checked": true
+    },
+    {
+      "id": "6b29e705e6c3ffd60e292b12",
+      "lang": "fr",
+      "topic": "les-bouchons",
+      "title": "Tu es le bouchon",
+      "when": "2026-12-22T07:53:00"
+    },
+    {
+      "id": "6b29ec78319f58a85d42fcda",
+      "lang": "fr",
+      "topic": "l-estime-de-soi",
+      "title": "Ton juge intérieur",
+      "when": "2026-12-22T19:25:00"
     }
   ],
   "recent_clips": [
-    "0294.mp4",
-    "0156.mp4",
-    "0022.mp4",
-    "0246.mp4",
-    "0142.mp4",
-    "0154.mp4",
-    "0199.mp4",
-    "0300.mp4",
-    "0108.mp4",
-    "0111.mp4",
-    "0238.mp4",
-    "0025.mp4",
-    "0337.mp4",
-    "0211.mp4",
-    "0036.mp4",
-    "0201.mp4",
-    "0241.mp4",
-    "0046.mp4",
-    "0229.mp4",
-    "0209.mp4",
-    "0223.mp4",
-    "0232.mp4",
-    "0247.mp4",
-    "0021.mp4",
-    "0287.mp4",
-    "0139.mp4",
-    "0182.mp4",
-    "0155.mp4",
-    "0045.mp4",
-    "0170.mp4",
-    "0276.mp4",
-    "0072.mp4",
-    "0138.mp4",
-    "0056.mp4",
-    "0195.mp4",
-    "0267.mp4",
-    "0309.mp4",
-    "0183.mp4",
-    "0283.mp4",
-    "0275.mp4",
     "0201.mp4",
     "0184.mp4",
     "0146.mp4",
@@ -538,6 +501,46 @@
     "0319.mp4",
     "0014.mp4",
     "0190.mp4",
+    "0201.mp4",
+    "0318.mp4",
+    "0192.mp4",
+    "0084.mp4",
+    "0268.mp4",
+    "0020.mp4",
+    "0153.mp4",
+    "0008.mp4",
+    "0220.mp4",
+    "0239.mp4",
+    "0324.mp4",
+    "0279.mp4",
+    "0007.mp4",
+    "0034.mp4",
+    "0298.mp4",
+    "0191.mp4",
+    "0261.mp4",
+    "0145.mp4",
+    "0316.mp4",
+    "0201.mp4",
+    "0186.mp4",
+    "0046.mp4",
+    "0229.mp4",
+    "0223.mp4",
+    "0294.mp4",
+    "0154.mp4",
+    "0246.mp4",
+    "0022.mp4",
+    "0156.mp4",
+    "0337.mp4",
+    "0300.mp4",
+    "0142.mp4",
+    "0108.mp4",
+    "0111.mp4",
+    "0199.mp4",
+    "0025.mp4",
+    "0209.mp4",
+    "0211.mp4",
+    "0036.mp4",
+    "0241.mp4",
     "0201.mp4"
   ],
   "reminders": [
@@ -548,6 +551,7 @@
     "hasard",
     "le-reveil-qui-sonne",
     "le-cv-qui-ment-poliment",
-    "la-confiance-en-soi"
+    "la-confiance-en-soi",
+    "le-stage-non-paye"
   ]
 }
