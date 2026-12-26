@@ -340,7 +340,8 @@
       "lang": "fr",
       "topic": "la-loi",
       "title": "Nul n'est censé ignorer la loi",
-      "when": "2026-12-26T08:08:00"
+      "when": "2026-12-26T08:08:00",
+      "checked": true
     },
     {
       "id": "6b2f6cc1739aa5785e93b0a3",
