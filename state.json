@@ -351,14 +351,16 @@
       "lang": "fr",
       "topic": "les-profs",
       "title": "Les profs, ce boulot impossible",
-      "when": "2026-12-31T07:38:00"
+      "when": "2026-12-31T07:38:00",
+      "checked": true
     },
     {
       "id": "6b35d2bd05dcaaa393cef8e7",
       "lang": "fr",
       "topic": "l-au-dela",
       "title": "L'au-delà, c'est un serveur",
-      "when": "2026-12-31T20:18:00"
+      "when": "2026-12-31T20:18:00",
+      "checked": true
     }
   ],
   "recent_clips": [
